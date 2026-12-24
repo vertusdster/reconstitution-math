@@ -1,0 +1,14 @@
+{
+  "name": "reconstitution-math",
+  "version": "1.0.0",
+  "description": "Reconstitution, concentration and insulin-syringe unit arithmetic with units in every argument name. No dependencies.",
+  "type": "module",
+  "exports": { "types": "./index.d.ts", "default": "./index.js" },
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["reconstitution", "concentration", "insulin syringe", "unit conversion", "mcg", "mg", "iu", "calculator"],
+  "homepage": "https://mcgcalc.com/",
+  "license": "MIT"
+}
